@@ -1,0 +1,64 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: streaming-messaging
+  artifacthub.io/containsSecurityUpdates: "false"
+  artifacthub.io/images: |
+    - name: nostalgiatv-server
+      image: purestream711/nostalgiatv-server:0.11.18-20261218-2051
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: support
+      url: https://github.com/kgrubb/nostalgiatv-helm-chart/issues
+    - name: source
+      url: https://github.com/kgrubb/nostalgiatv-helm-chart
+    - name: docker
+      url: https://hub.docker.com/r/purestream711/nostalgiatv-server
+  artifacthub.io/prerelease: "false"
+  artifacthub.io/signKey: |
+    fingerprint: AFB495384FDAD4EDC0EBF8FECA999A73395F45FD
+    url: https://kgrubb.github.io/nostalgiatv-helm-chart/public.key
+apiVersion: v2
+appVersion: 0.11.18-20261218-2051
+description: Helm chart for the NostalgiaTV companion server (schedules, Jellyfin/Plex/Emby,
+  HDHR)
+home: https://hub.docker.com/r/purestream711/nostalgiatv-server
+icon: https://kgrubb.github.io/nostalgiatv-helm-chart/logo.png
+keywords:
+- - nostalgiatv
+- - jellyfin
+- - plex
+- - emby
+- - hdhr
+- - iptv
+maintainers:
+- - email: 8471701+kgrubb@users.noreply.github.com
+  name: kgrubb
+  url: https://github.com/kgrubb
+name: nostalgiatv
+sources:
+- - https://hub.docker.com/r/purestream711/nostalgiatv-server
+- - https://github.com/kgrubb/nostalgiatv-helm-chart
+type: application
+version: 0.4.11
+
+...
+files:
+  nostalgiatv-0.4.11.tgz: sha256:50673ae12272719b71e0bf03c61da4e36dbf11750e9fc1e2b0676fcac359d098
+-----BEGIN PGP SIGNATURE-----
+
+wsFcBAEBCgAQBQJrJfJVCRDKmZpzOV9F/QAAyG4QAIutd4zmkAW+lGckndoREyIr
+mJubHipiZ0aAdnO0qJPIINW9uSZW/Wu1qtvp/GU5KMO/Kt/t2n2XymypmmZzc3g7
+aqRZifSJ4EbNWsxVw+CHhkzYxRpSEqShiDiObvg2Ipdxnr1fXhbQ5uwlFtogCsJx
+40n2Ng33QYV8EqpNrSNlQ87yCypoP2j7KsZ0EjmLmdx3EghuAlxQ3riiSMnwGiaa
+tqsJkWvrwFz5dFfoJfpS0hAs3nbkp2yLqQ6h+Hv7hEen95PmhwRfqeL88oRkHTOf
+zH7TqD0B16IcVwQ/QuC6n91laMJ40I20ah883n8K5Z9B6Tn8tuqqPcChRmcwc5du
+yCSPSLfFqWPCPfwVqPGrCxuh1cPvHPxjOu4X5+fuB0/E+nHpp0+byVSUuAgB3kVE
+NpRuU0yBrmACj/nQf9fE12L6lNe58YFpXFODCYBjN0qgqpOUb92zAJoRRyK84ZL7
+Suc/IZDpF4N6/0iKAnXo1dC1eIflf4OYfLErgMjpLTIevjyxN34O2MTDUFFoZ4b+
+RmeZ4U1hbqsCcH8kPpDTFPvXnHOug/nVJdG2+QJF2uBCq6Goo9hzqwT6lcg4z8rR
+wR3Juk9kAQ/7yRVagFzCZS930VqorBRDRY76ktjiKkjtfj3Yl9dAz+PBicRXH4IV
+/fStI1smZXbdX7qCyuIQ
+=imId
+-----END PGP SIGNATURE-----
