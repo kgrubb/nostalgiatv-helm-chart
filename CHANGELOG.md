@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.15] - 2026-12-31
+
+### Fixed
+- bump NostalgiaTV app image to 0.11.24-20261230-1813
+
+
+
 ## [0.4.14] - 2026-12-28
 
 ### Fixed
