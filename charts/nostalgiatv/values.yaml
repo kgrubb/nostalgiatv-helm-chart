@@ -2,7 +2,7 @@
 image:
   repository: purestream711/nostalgiatv-server
   # renovate: datasource=docker depName=purestream711/nostalgiatv-server
-  tag: "0.11.24-20261230-1813"
+  tag: "0.11.25-20270101-0140"
   # Optional immutable pin, e.g. sha256:b2f577c8...
   digest: ""
   pullPolicy: IfNotPresent
